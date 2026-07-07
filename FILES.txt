@@ -1,0 +1,492 @@
+﻿mylogo.png
+utils\xjtu-cshonor-utils\出国交流\DS160填写步骤指导.pdf
+utils\xjtu-cshonor-utils\出国交流\伯克利交流全攻略.pdf
+utils\xjtu-cshonor-utils\出国交流\美国F1签证材料清单-理工.pdf
+utils\xjtu-cshonor-utils\出国交流\美国F1签证预约步骤指导.pdf
+utils\xjtu-cshonor-utils\升学\保研相关\计学组-保研经验分享-91zqy.pdf
+utils\xjtu-cshonor-utils\升学\保研相关\计试2101-贺睿杰-保研经验贴.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\2009-2023 真题与解析打印版408.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2009计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2010计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2011计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2012计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2013计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2014计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2015计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2016计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2017计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2018计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2019计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2020计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2021计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2022年计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\真题\2023年计算机考研408真题.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2009答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2010答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2011答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2012答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2013答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2014答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2015答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2016答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2017答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2018答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2019答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2020答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2021答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2022答案.pdf
+utils\xjtu-cshonor-utils\升学\考研相关\答案\2023答案.pdf
+utils\xjtu-cshonor-utils\杂项\Linux 常用命令指南.pdf
+utils\xjtu-cshonor-utils\杂项\【钱学组】CET4复习备考.pdf
+utils\xjtu-cshonor-utils\杂项\大三课程编号.xls
+utils\xjtu-cshonor-utils\杂项\大二课程编号.xls
+utils\xjtu-cshonor-utils\杂项\imgs\体系结构考试分布图.png
+utils\xjtu-cshonor-utils\杂项\学校政策文件\电信学部关于推荐2024年优秀应届本科毕业生免试攻读研究生工作的实施办法.pdf
+utils\xjtu-cshonor-utils\杂项\学校政策文件\西安交通大学基础拔尖班、人工智能试验班学生管理规定-2019年7号.pdf
+utils\xjtu-cshonor-utils\杂项\学校政策文件\西安交通大学本科生综合素质测评成绩评定办法.pdf
+utils\xjtu-cshonor-utils\杂项\学校政策文件\钱学森书院综合素质测评细则(2022版).pdf
+utils\xjtu-cshonor-utils\杂项\组织架构文件\“思博”计试伴学小组章程.pdf
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\后续内容\lstm transformer.zip
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\后续内容\RNN, Transformer, GAN.pptx
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\后续内容\SVD&PCA.zip
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\第一次讨论课.zip
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\dual_algorithm.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\gd.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\history1.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\history2.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\history3.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\history4.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\L1L2.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\logo.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\logo2.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\loss.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\perceptron_algorithm.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\perceptron_explain.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\supervised_learning.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\第5讲-深度学习基础.zip
+utils\xjtu-cshonor-utils\竞赛\大学生算法竞赛入门.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\2018大学物理阶段2答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\2018版大物阶段二试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\2019版南卷汇-大物上期末试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\2020版大学物理作业参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\【钱学组】2017大物1阶段二参考答案(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\【钱学组】大学物理学(理论)力学部分复习资料.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\【钱学组】大学物理学(理论)电磁学部分复习资料.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\【钱学组】大物阶段二复习讲座-2023版.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\大学物理上作业册(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\大学物理上册作业解析（2025）.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\大学物理习题解析答案1_西安交通大学出版社_吴百诗.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\大学物理学 上册作业解答.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\大物上2017期中.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\大物上2017期末.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\大物上二阶段试题(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\大物学习指导.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\彭_大学物理_上_期中真题集.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\彭_大物上期末试题集2025年版.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\钱院学辅-大学物理纸质作业题解（上）v1.0.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理实验（上）\大物实验 (1) (1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理实验（上）\大物实验2需实验报告.jpg
+utils\xjtu-cshonor-utils\课内资料\大一\大学物理实验（上）\大物实验绪论.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(上)\2023高数上期中真题及答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(上)\【彭康学导】高数上期中答案（2010-2018汇编）.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(上)\【彭康学导】高数上期中试题（2010-2018汇编）.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(上)\【钱学组&AI学组】工科数学分析基础(I)期末复习资料 (1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(上)\吉米多维奇.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(上)\工数上辅导书.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(上)\彭小帮高数上期末试卷集2024年版_含解.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(上)\数学实验 第2版 - 李继成.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(上)\西安交通大学MATLAB个人版安装指南stu(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(上)\高数2019期中测试及答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(上)\高数上期中小助手.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(上)\高数上期末小助手.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(下)\2024-2025高数下期末试卷及答案(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(下)\2025高数下期中-真题及答案(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(下)\工数下辅导书.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(下)\彭_高数下期中真题集2025年版.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(下)\彭康学导团25版高数下期末真题.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\工科数学分析(下)\彭康学导团25版高数下期末真题答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\数据结构\DS1-基础知识.pptx
+utils\xjtu-cshonor-utils\课内资料\大一\数据结构\DS2 线性表 (4).pptx
+utils\xjtu-cshonor-utils\课内资料\大一\数据结构\DS3 受限线性表 (3).pptx
+utils\xjtu-cshonor-utils\课内资料\大一\数据结构\DS4 扩展线性表 (1).pptx
+utils\xjtu-cshonor-utils\课内资料\大一\数据结构\DS5 树和二叉树 (1).pptx
+utils\xjtu-cshonor-utils\课内资料\大一\数据结构\DS6 图(1).pptx
+utils\xjtu-cshonor-utils\课内资料\大一\数据结构\DS7 排序算法 (1).pptx
+utils\xjtu-cshonor-utils\课内资料\大一\数据结构\DS8 查找算法(2).pptx
+utils\xjtu-cshonor-utils\课内资料\大一\数据结构\数据结构模拟题v1.0.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\数据结构\答案-数据结构模拟题v1.0.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\2020离散期末 (1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\2023-2024 离散期末.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\离散数学 [陈建明，曾明，刘国荣 编] 2012年版.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\课件\离散数学 第3章 集合(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\课件\离散数学 第4章 关系(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\课件\离散数学 第5章 函数.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\课件\离散数学 第6章 代数系统(2).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\课件\离散数学 第6章 代数系统(3).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\课件\离散数学 第6章 代数系统.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\课件\离散数学 第7章 格与布尔代数(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\课件\离散数学 第7章 格与布尔代数(2).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\课件\离散数学 第8章 图论(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\离散数学\课件\离散数学 第8章 图论(2)(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\Effective+C++中文版（第三版）.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\Linux 常用命令指南.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\XJTU计学组程设第一次推荐题目(洛谷).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\作业选讲答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\作业选讲题目.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\程设期中讲座模拟题.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\第n+1次程设作业.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\第n次程设作业.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\算法竞赛（上册） (罗勇军，郭卫斌).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\算法竞赛（下册） (罗勇军，郭卫斌).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\计算机程序设计小助手_计学组.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\计试2401 程设期中 非官网题解.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\第一部分讲解(手写版).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\第一部分讲解(纯净版).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\计算机程序设计小助手_计学组.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\线性代数与解析几何\代数学引论（第1卷） - 柯斯特利金.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\线性代数与解析几何\线性代数与解析几何课后题详解（意见征集稿）(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大一\线性代数与解析几何\线性代数习题集【苏联】普罗斯库烈.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\线性代数与解析几何\西交线性代数辅导书.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO01.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO02.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO03.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO04.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO05.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO06.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO07.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO08.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO09.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO10.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO11.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO12.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO13.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO14.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO15.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO16.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO17.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO18.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO19.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO20.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO21-.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO22.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO23.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO24.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO25-.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO26-.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO27-.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO28.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO29.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO30-.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO31.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO32.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO33.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO34.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO35.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO40.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO41.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO42.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO43_.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO44_.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO45_.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO46_.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO10阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO11阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO12阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO13阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO14阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO15阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO16阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO17阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO18阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO19阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO1阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO20阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO21阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO22阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO23阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO24阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO25阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO26阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO27阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO28阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO29阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO2阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO30阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO31阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO32阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO33阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO34阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO3阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO40阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO41阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO42阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO43阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO44阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO45阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO46阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO47阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO48阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO49阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO4阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO50阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO51阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO52阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO53阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO54阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO5阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO6阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO7阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO8阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO阅读文本及解析\TPO9阅读文本及解析.docx
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\PythonTkinter入门1.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\PythonTkinter入门2.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\参考书籍-Python与Tkinter编程.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\计算机科学导论原书第3版.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\课件\ML1_Intro.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\课件\ML1_model selection.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\课件\ML2_linear model.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\课件\一、计算与计算思维.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\课件\七、密码学与信息安全.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\课件\三、计算机发展史.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\课件\二、计算机的表示与计算.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\课件\五、如何让程序更快.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\课件\六、计算机网络.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\课件\四、程序是如何执行的.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\大三课程编号.xls
+utils\xjtu-cshonor-utils\课内资料\大三\人工智能导论\【钱学组】《人工智能导论》知识点整理.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\人工智能导论\人工智能导论往年题.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\优化方法基础(凸优化)\优化方法2024试题回忆版.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\优化方法基础(凸优化)\凸优化2023年秋季学期回忆版.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\优化方法基础(凸优化)\凸优化2023答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\操作系统\OS 考试模拟题答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\操作系统\OS原理试题模拟题.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\操作系统\操作系统原理复习.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\数值分析\往年题-2017（应该是）.docx
+utils\xjtu-cshonor-utils\课内资料\大三\数值分析\往年题-2017（应该是）.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\数值分析\数值分析总结笔记-杨亦齐.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\数值分析\数值分析期末25年春回忆版.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\数值分析\数值分析期末试题24fall回忆版.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\机器学习\机器学习回忆版试题v1.0.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\机器学习\机器学习回忆版试题v2.0.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\计算机体系结构\26陈衡体系结构试题回忆.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\计算机组成原理\计算机组成原理 期末题一.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\计算机组成原理\计算机组成原理 期末题二.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\计算机网络\计算机网络某年考试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\计算机网络\计算机网络模拟题答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\计算机视觉\计算机视觉-苏远歧-26回忆.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\大学物理(下)\2016大物下期末.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\大学物理(下)\大学物理下册习题册.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\大学物理(下)\大学物理下册作业解析.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\大学物理(下)\大学物理习题解析答案2西安交通大学出版社吴百诗.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\大学物理(下)\大学物理作业题解析（下）v1.0——钱院学辅出品(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大二\大学物理(下)\大学物理学下.zip
+utils\xjtu-cshonor-utils\课内资料\大二\大学物理(下)\试题1-大物下第一次阶段测试-计学组.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\大学物理(下)\试题2-大物下册阶段考.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\20summary2025.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\~$第0章-课程概述2026(2).pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\~$第3章RE2025.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\关注编译原理的等价性-赵银亮.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\形式语言与编译2. 西交考题(24级回忆版).pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\形式语言某年考试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\知识图谱2026.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第0章-课程概述2026(2).pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第10章2024.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第11章2024.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第1章形式语言概述-2025.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第2章DFA2025.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第2章NFA2025.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第3章RE2025.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第4章-2025.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第5章2025.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第6章2024.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第7章2025.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第8章2024.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\第9章2024.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\课程总结与知识梳理2026.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\形式语言与编译作业题参考答案\01.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\形式语言与编译作业题参考答案\02.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\形式语言与编译作业题参考答案\03.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\形式语言与编译作业题参考答案\04.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\形式语言与编译作业题参考答案\05.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\形式语言与编译作业题参考答案\06.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\形式语言与编译作业题参考答案\07.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\形式语言与编译作业题参考答案\08.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\形式语言与编译作业题参考答案\09.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\形式语言与编译\形式语言与编译作业题参考答案\10.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\23届数据结构回忆试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\图.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\排序 1.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第一课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第七课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第三课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第九课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第二十课讲义及考试答疑安排 (1).pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第二课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第五课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第八课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第六课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第十、十一课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第十七课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第十三课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第十九课 排序.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第十二课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第十五课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第十八课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第十六课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第十四课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构第四课.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\数据结构高分笔记2022天勤.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\查找.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\树.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数据结构\队列.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\Word版-数学物理方程往年题17-20.zip
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\【南卷汇】大二上数理方程期末试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\数理方程PPT-讲座-yyy.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\数理方程PPT-讲座-yyy.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\数理方程往年题17-20.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\数理方程笔记-yyy.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2017-1-B卷-答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2018-1 数理方程A 答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2018-1 数理方程A 试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2018-1 数理方程B 答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2018-1 数理方程B 试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2018-9 数理方程B 答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2018-9 数理方程B 试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2019-5 数理方程A 答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2019-5 数理方程A 试卷.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2019-5 数理方程B 答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2019-5 数理方程B 试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2020-7 年数理方程A.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2020-7年数理方程A答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\2020-7年数理方程B.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\数理方程\PDF版-数理方程往年题17-20\202007年数理方程B答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\【南卷汇】大二下概率论试题及提纲.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\期中考试.zip
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\期末考试.zip
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\课后题参考答案-概率论与随机过程.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\参考答案拆分版-概率论与数理统计\习题10参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\参考答案拆分版-概率论与数理统计\习题11参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\参考答案拆分版-概率论与数理统计\习题12参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\参考答案拆分版-概率论与数理统计\习题1参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\参考答案拆分版-概率论与数理统计\习题2参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\参考答案拆分版-概率论与数理统计\习题3参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\参考答案拆分版-概率论与数理统计\习题4参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\参考答案拆分版-概率论与数理统计\习题5参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\参考答案拆分版-概率论与数理统计\习题6参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\参考答案拆分版-概率论与数理统计\习题7参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\参考答案拆分版-概率论与数理统计\习题8参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\概率论与随机过程\参考答案拆分版-概率论与数理统计\习题9参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\汇编语言\汇编某年考试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\汇编语言\汇编语言课件合并版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\汇编语言\汇编语言（第4版） (王爽) .pdf
+utils\xjtu-cshonor-utils\课内资料\大二\汇编语言\汇编课后题答案清华大学出版社沈美明版).pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电子技术基础\夸克扫描王_课程电子技术基础B卷(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电子技术基础\电子技术2025真题 - 副本.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电子技术基础\电子技术期末（18、16、15、14、13、12、11、21）.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电子技术基础\电子技术电工学2_12622225.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电子技术基础\电子技术课后习题答案 (1).pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电子技术基础\电子技术（电工学II）要点与解题(1) (1).pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题10-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题11-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题12-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题13-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题14-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题15-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题16-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题17-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题2-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题3-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题4-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题5-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题6-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题7-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题8-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\习题9-留白版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\南卷汇_电路真题2013-2019.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\电路2025.06真题回忆版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\电路2501真题回忆版_仲英学辅出品.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\电路经验分享-yxy.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\电路经验分享-yxy.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\电路\电路经验分享.pptx
+utils\xjtu-cshonor-utils\课内资料\大二\电路\电路（慕课版）习题参考答案20240225.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\电路\邹建龙-2022秋季学期电路课程平时分计算方法.docx
+utils\xjtu-cshonor-utils\课内资料\大二\电路\邹建龙-2022秋季学期电路课程平时分计算方法.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\神经生物学与脑科学\神经生物学与脑科学V3.0.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\神经生物学与脑科学\2018年神经生物学与脑科学-复习资料\复习笔记1.docx
+utils\xjtu-cshonor-utils\课内资料\大二\神经生物学与脑科学\2018年神经生物学与脑科学-复习资料\复习笔记1.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\神经生物学与脑科学\2018年神经生物学与脑科学-复习资料\复习笔记2.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\神经生物学与脑科学\2018年神经生物学与脑科学-复习资料\复习笔记3.docx
+utils\xjtu-cshonor-utils\课内资料\大二\神经生物学与脑科学\2018年神经生物学与脑科学-复习资料\复习笔记3.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\1_算法分析与设计试题.docx
+utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\1_算法分析与设计试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\2024算法设计与分析模拟题(finalVersion).pdf
+utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\2025-2026算法回忆试题.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\2_算法分析与设计-参考答案.docx
+utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\2_算法分析与设计-参考答案.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\往年题1_算法分析与设计试题.docx
+utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\算法设计与分析习题解答-第4版.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\算法设计与分析模拟题2024.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\算法设计与分析西安交通大学考试题(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大二\管理学基础(弃用)\管理学基础考试题型.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\组合数学\组合数学2023期末试题（回忆版）(1).pdf
+utils\xjtu-cshonor-utils\课内资料\大二\计算机系统导论\程序员自我修养.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\计算机系统导论\计算机系统导论期末-单丹枫.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\计算机系统导论\计算机系统导论期末-李昊.pdf
+utils\xjtu-cshonor-utils\课内资料\大四\复杂网络动力学\计学组-复杂网路动力学复习资料.pdf
+utils\xjtu-cshonor-utils\课内资料\大四\数据挖掘\2024 数据挖掘回忆.pdf
+utils\xjtu-cshonor-utils\课内资料\大四\自然语言理解\自然语言理解2023年回忆版.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\LecTCS.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\1.Turing Machine and Halting\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\2.Karatsuba Algorithm and the Master Theorem\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\3.Examples of Randomized Algorithms\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\4. Zero-Knowledge Proof, a Cryptographic Primitive\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\5.Nash Equilibrium, a Solution Concept from Game Theory\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\6.Continued Fraction, a Topic from Number Theory\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\7.Condition Number and Ill-Conditioned Matrix\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\Solutions\Reference for Assignment 2.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\Solutions\Reference for Assignment 4.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\Solutions\Reference for Assignment 6.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\Solutions\solution1.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\Solutions\solution3.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\Solutions\solution5.pdf
+utils\xjtu-cshonor-utils\课内资料\思政课资料\2023年近代史真题(1) (1)_202506160140_44628.pdf
+utils\xjtu-cshonor-utils\课内资料\思政课资料\【钱学组】《史纲》复习提纲（第三版） (1).pdf
+utils\xjtu-cshonor-utils\课内资料\思政课资料\【钱学组】《思修（2023年版）》复习提纲（第二版）.pdf
+utils\xjtu-cshonor-utils\课内资料\思政课资料\【钱学组】思想道德与法治往年卷及参考解答(1).pdf
+utils\xjtu-cshonor-utils\课内资料\思政课资料\军事理论知识梳理.pdf
+utils\xjtu-cshonor-utils\课内资料\思政课资料\军事理论配套习题.pdf
+utils\xjtu-cshonor-utils\课内资料\思政课资料\西安交大2019级国防教育（A）（回忆版）.docx
+utils\xjtu-cshonor-utils\课内资料\思政课资料\近代史习题(1).pdf
+utils\xjtu-cshonor-utils\课内资料\思政课资料\近代史课后题典型题.pdf
+utils\xjtu-cshonor-utils\课内资料\成绩分布\计试大三课程成绩分布.xlsx
+utils\xjtu-cshonor-utils\课内资料\成绩分布\计试大二课程成绩分布.xlsx
+utils\xjtu-cshonor-utils\课内资料\成绩分布\计试大四课程成绩分布.xlsx
+杂项\Linux 常用命令指南.pdf
+杂项\【钱学组】CET4复习备考.pdf
+杂项\imgs\体系结构考试分布图.png
+杂项\学校政策文件\电信学部关于推荐2024年优秀应届本科毕业生免试攻读研究生工作的实施办法.pdf
+杂项\学校政策文件\西安交通大学基础拔尖班、人工智能试验班学生管理规定-2019年7号.pdf
+杂项\学校政策文件\西安交通大学本科生综合素质测评成绩评定办法.pdf
+杂项\学校政策文件\钱学森书院综合素质测评细则(2022版).pdf
+杂项\组织架构文件\“思博”计试伴学小组章程.pdf
+杂项\课程编号合集\大三课程编号.xls
+杂项\课程编号合集\大二课程编号.xls
+研讨班\后续内容\lstm transformer.zip
+研讨班\后续内容\RNN, Transformer, GAN.pptx
+研讨班\后续内容\SVD&PCA.zip
+研讨班\基础概念\第一次讨论课.zip
+研讨班\基础概念\图片\dual_algorithm.png
+研讨班\基础概念\图片\gd.png
+研讨班\基础概念\图片\history1.png
+研讨班\基础概念\图片\history2.png
+研讨班\基础概念\图片\history3.png
+研讨班\基础概念\图片\history4.png
+研讨班\基础概念\图片\L1L2.png
+研讨班\基础概念\图片\logo.png
+研讨班\基础概念\图片\logo2.png
+研讨班\基础概念\图片\loss.png
+研讨班\基础概念\图片\perceptron_algorithm.png
+研讨班\基础概念\图片\perceptron_explain.png
+研讨班\基础概念\图片\supervised_learning.png
+研讨班\深度神经网络\第5讲-深度学习基础.zip
