@@ -1,4 +1,5 @@
 ﻿mylogo.png
+utils\xjtu-cshonor-utils\LICENSE
 utils\xjtu-cshonor-utils\出国交流\DS160填写步骤指导.pdf
 utils\xjtu-cshonor-utils\出国交流\伯克利交流全攻略.pdf
 utils\xjtu-cshonor-utils\出国交流\美国F1签证材料清单-理工.pdf
@@ -46,9 +47,17 @@ utils\xjtu-cshonor-utils\杂项\学校政策文件\西安交通大学基础拔�
 utils\xjtu-cshonor-utils\杂项\学校政策文件\西安交通大学本科生综合素质测评成绩评定办法.pdf
 utils\xjtu-cshonor-utils\杂项\学校政策文件\钱学森书院综合素质测评细则(2022版).pdf
 utils\xjtu-cshonor-utils\杂项\组织架构文件\“思博”计试伴学小组章程.pdf
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\SVM支持向量机\ch4.ipynb
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\SVM支持向量机\Support Vector Machine.py
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\决策树\ch3.ipynb
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\决策树\DecisionTree.py
 utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\后续内容\lstm transformer.zip
 utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\后续内容\RNN, Transformer, GAN.pptx
 utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\后续内容\SVD&PCA.zip
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\1.Introduction_to_statistical_learning_methods.ipynb
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\2.Perceptron.ipynb
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\ch1.ipynb
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\Perceptron.py
 utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\第一次讨论课.zip
 utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\dual_algorithm.png
 utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\gd.png
@@ -63,7 +72,21 @@ utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\loss.p
 utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\perceptron_algorithm.png
 utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\perceptron_explain.png
 utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\基础概念\img\supervised_learning.png
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\ch5-deeplearning.ipynb
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\什么是卷积.mp4
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\反向传播算法与微积分.mp4
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\深度学习之反向传播算法.mp4
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\深度学习之神经网络的结构.mp4
 utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\第5讲-深度学习基础.zip
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\data\MNIST\raw\t10k-images-idx3-ubyte
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\data\MNIST\raw\t10k-images-idx3-ubyte.gz
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\data\MNIST\raw\t10k-labels-idx1-ubyte
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\data\MNIST\raw\t10k-labels-idx1-ubyte.gz
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\data\MNIST\raw\train-images-idx3-ubyte
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\data\MNIST\raw\train-images-idx3-ubyte.gz
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\data\MNIST\raw\train-labels-idx1-ubyte
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\data\MNIST\raw\train-labels-idx1-ubyte.gz
+utils\xjtu-cshonor-utils\研讨班\机器学习讨论班\深度神经网络\pics\cat-dog.gif
 utils\xjtu-cshonor-utils\竞赛\大学生算法竞赛入门.pdf
 utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\2018大学物理阶段2答案.pdf
 utils\xjtu-cshonor-utils\课内资料\大一\大学物理(上)\2018版大物阶段二试题.pdf
@@ -143,10 +166,27 @@ utils\xjtu-cshonor-utils\课内资料\大一\程序设计\计试2401 程设期�
 utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\第一部分讲解(手写版).pdf
 utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\第一部分讲解(纯净版).pdf
 utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\计算机程序设计小助手_计学组.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\说明.txt
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\常用网站\w3school（自学网站）.url
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\常用网站\中文c++文档.url
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\常用网站\洛谷（新手、竞赛均可）.url
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\常用网站\英文c++文档.url
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\常用网站\菜鸟教程（自学网站）.url
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\部分code\第一题索引.cpp
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\部分code\第三题单词统计.cpp
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\部分code\第二题开灯方法1.cpp
+utils\xjtu-cshonor-utils\课内资料\大一\程序设计\代码及讲义(2022.10.29期中讲座)\部分code\第二题开灯方法2.cpp
 utils\xjtu-cshonor-utils\课内资料\大一\线性代数与解析几何\代数学引论（第1卷） - 柯斯特利金.pdf
 utils\xjtu-cshonor-utils\课内资料\大一\线性代数与解析几何\线性代数与解析几何课后题详解（意见征集稿）(1).pdf
 utils\xjtu-cshonor-utils\课内资料\大一\线性代数与解析几何\线性代数习题集【苏联】普罗斯库烈.pdf
 utils\xjtu-cshonor-utils\课内资料\大一\线性代数与解析几何\西交线性代数辅导书.pdf
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\Factual and Negative Factual Information.mp4
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\Inference and Rhetorical Purpose.mp4
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\insert text .mp4
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\Sentence Simplification.mp4
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\tips for TOEFL reading.mp4
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\Type9-10.mp4
+utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\vocabulary.mp4
 utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO01.pdf
 utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO02.pdf
 utils\xjtu-cshonor-utils\课内资料\大一\英语\托福强化\托福\TPO\托福真题-TPO03.pdf
@@ -421,6 +461,7 @@ utils\xjtu-cshonor-utils\课内资料\大二\神经生物学与脑科学\2018年
 utils\xjtu-cshonor-utils\课内资料\大二\神经生物学与脑科学\2018年神经生物学与脑科学-复习资料\复习笔记2.pdf
 utils\xjtu-cshonor-utils\课内资料\大二\神经生物学与脑科学\2018年神经生物学与脑科学-复习资料\复习笔记3.docx
 utils\xjtu-cshonor-utils\课内资料\大二\神经生物学与脑科学\2018年神经生物学与脑科学-复习资料\复习笔记3.pdf
+utils\xjtu-cshonor-utils\课内资料\大二\神经生物学与脑科学\2018年神经生物学与脑科学-复习资料\神经宝典.txt
 utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\1_算法分析与设计试题.docx
 utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\1_算法分析与设计试题.pdf
 utils\xjtu-cshonor-utils\课内资料\大二\算法设计与分析\2024算法设计与分析模拟题(finalVersion).pdf
@@ -440,13 +481,48 @@ utils\xjtu-cshonor-utils\课内资料\大四\复杂网络动力学\计学组-复
 utils\xjtu-cshonor-utils\课内资料\大四\数据挖掘\2024 数据挖掘回忆.pdf
 utils\xjtu-cshonor-utils\课内资料\大四\自然语言理解\自然语言理解2023年回忆版.pdf
 utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\LecTCS.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\1.Turing Machine and Halting\document.aux
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\1.Turing Machine and Halting\document.log
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\1.Turing Machine and Halting\document.out
 utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\1.Turing Machine and Halting\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\1.Turing Machine and Halting\document.synctex.gz
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\1.Turing Machine and Halting\document.tex
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\2.Karatsuba Algorithm and the Master Theorem\document.aux
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\2.Karatsuba Algorithm and the Master Theorem\document.log
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\2.Karatsuba Algorithm and the Master Theorem\document.out
 utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\2.Karatsuba Algorithm and the Master Theorem\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\2.Karatsuba Algorithm and the Master Theorem\document.synctex.gz
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\2.Karatsuba Algorithm and the Master Theorem\document.tex
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\3.Examples of Randomized Algorithms\document.aux
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\3.Examples of Randomized Algorithms\document.log
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\3.Examples of Randomized Algorithms\document.out
 utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\3.Examples of Randomized Algorithms\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\3.Examples of Randomized Algorithms\document.synctex.gz
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\3.Examples of Randomized Algorithms\document.tex
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\4. Zero-Knowledge Proof, a Cryptographic Primitive\document.aux
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\4. Zero-Knowledge Proof, a Cryptographic Primitive\document.log
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\4. Zero-Knowledge Proof, a Cryptographic Primitive\document.out
 utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\4. Zero-Knowledge Proof, a Cryptographic Primitive\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\4. Zero-Knowledge Proof, a Cryptographic Primitive\document.synctex.gz
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\4. Zero-Knowledge Proof, a Cryptographic Primitive\document.tex
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\5.Nash Equilibrium, a Solution Concept from Game Theory\document.aux
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\5.Nash Equilibrium, a Solution Concept from Game Theory\document.log
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\5.Nash Equilibrium, a Solution Concept from Game Theory\document.out
 utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\5.Nash Equilibrium, a Solution Concept from Game Theory\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\5.Nash Equilibrium, a Solution Concept from Game Theory\document.synctex.gz
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\5.Nash Equilibrium, a Solution Concept from Game Theory\document.tex
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\6.Continued Fraction, a Topic from Number Theory\document.aux
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\6.Continued Fraction, a Topic from Number Theory\document.log
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\6.Continued Fraction, a Topic from Number Theory\document.out
 utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\6.Continued Fraction, a Topic from Number Theory\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\6.Continued Fraction, a Topic from Number Theory\document.synctex.gz
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\6.Continued Fraction, a Topic from Number Theory\document.tex
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\7.Condition Number and Ill-Conditioned Matrix\document.aux
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\7.Condition Number and Ill-Conditioned Matrix\document.log
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\7.Condition Number and Ill-Conditioned Matrix\document.out
 utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\7.Condition Number and Ill-Conditioned Matrix\document.pdf
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\7.Condition Number and Ill-Conditioned Matrix\document.synctex.gz
+utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\7.Condition Number and Ill-Conditioned Matrix\document.tex
 utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\Solutions\Reference for Assignment 2.pdf
 utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\Solutions\Reference for Assignment 4.pdf
 utils\xjtu-cshonor-utils\课内资料\小学期相关\GreatIdeasofTheoreticalComputerScience\Solutions\Reference for Assignment 6.pdf
@@ -485,9 +561,17 @@ utils\竞赛\大学生程序竞赛.pdf
 杂项\课程编号合集\大二课程编号.xls
 杂项\课程编号合集\课程编号合集\大三课程编号.xls
 杂项\课程编号合集\课程编号合集\大二课程编号.xls
+研讨班\SVM支持向量机\ch4.ipynb
+研讨班\SVM支持向量机\Support Vector Machine.py
+研讨班\决策树\ch3.ipynb
+研讨班\决策树\DecisionTree.py
 研讨班\后续内容\lstm transformer.zip
 研讨班\后续内容\RNN, Transformer, GAN.pptx
 研讨班\后续内容\SVD&PCA.zip
+研讨班\基础概念\1.Introduction_to_statistical_learning_methods.ipynb
+研讨班\基础概念\2.Perceptron.ipynb
+研讨班\基础概念\ch1.ipynb
+研讨班\基础概念\Perceptron.py
 研讨班\基础概念\第一次讨论课.zip
 研讨班\基础概念\图片\dual_algorithm.png
 研讨班\基础概念\图片\gd.png
@@ -502,5 +586,21 @@ utils\竞赛\大学生程序竞赛.pdf
 研讨班\基础概念\图片\perceptron_algorithm.png
 研讨班\基础概念\图片\perceptron_explain.png
 研讨班\基础概念\图片\supervised_learning.png
+研讨班\深度神经网络\1.Introduction_to_statistical_learning_methods-checkpoint.ipynb
+研讨班\深度神经网络\ch5-deeplearning.ipynb
+研讨班\深度神经网络\什么是卷积.mp4
+研讨班\深度神经网络\反向传播算法与微积分.mp4
+研讨班\深度神经网络\深度学习之反向传播算法.mp4
+研讨班\深度神经网络\深度学习之神经网络的结构.mp4
 研讨班\深度神经网络\第5讲-深度学习基础.zip
+研讨班\深度神经网络\data\data\raw\t10k-images-idx3-ubyte
+研讨班\深度神经网络\data\data\raw\t10k-images-idx3-ubyte.gz
+研讨班\深度神经网络\data\data\raw\t10k-labels-idx1-ubyte
+研讨班\深度神经网络\data\data\raw\t10k-labels-idx1-ubyte.gz
+研讨班\深度神经网络\data\data\raw\train-images-idx3-ubyte
+研讨班\深度神经网络\data\data\raw\train-images-idx3-ubyte.gz
+研讨班\深度神经网络\data\data\raw\train-labels-idx1-ubyte
+研讨班\深度神经网络\data\data\raw\train-labels-idx1-ubyte.gz
+研讨班\深度神经网络\pics\cat-dog.gif
+竞赛\mkdocs.yml
 课内资料\大三\杂项文件\imgs\体系结构考试分布图.png
