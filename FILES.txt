@@ -255,6 +255,9 @@ utils\xjtu-cshonor-utils\课内资料\大一\计算机科学技术导论\课件\
 utils\xjtu-cshonor-utils\课内资料\大三\大三课程编号.xls
 utils\xjtu-cshonor-utils\课内资料\大三\人工智能导论\【钱学组】《人工智能导论》知识点整理.pdf
 utils\xjtu-cshonor-utils\课内资料\大三\人工智能导论\人工智能导论往年题.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\优化方法基础\优化方法2024试题回忆版.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\优化方法基础\凸优化2023年秋季学期回忆版.pdf
+utils\xjtu-cshonor-utils\课内资料\大三\优化方法基础\凸优化2023答案.pdf
 utils\xjtu-cshonor-utils\课内资料\大三\优化方法基础(凸优化)\优化方法2024试题回忆版.pdf
 utils\xjtu-cshonor-utils\课内资料\大三\优化方法基础(凸优化)\凸优化2023年秋季学期回忆版.pdf
 utils\xjtu-cshonor-utils\课内资料\大三\优化方法基础(凸优化)\凸优化2023答案.pdf
@@ -462,16 +465,26 @@ utils\xjtu-cshonor-utils\课内资料\思政课资料\近代史课后题典型�
 utils\xjtu-cshonor-utils\课内资料\成绩分布\计试大三课程成绩分布.xlsx
 utils\xjtu-cshonor-utils\课内资料\成绩分布\计试大二课程成绩分布.xlsx
 utils\xjtu-cshonor-utils\课内资料\成绩分布\计试大四课程成绩分布.xlsx
+utils\xjtu-cshonor-utils\课内资料\杂项文件\imgs\体系结构考试分布图.png
+utils\竞赛\大学生程序竞赛.pdf
 杂项\Linux 常用命令指南.pdf
 杂项\【钱学组】CET4复习备考.pdf
 杂项\imgs\体系结构考试分布图.png
+杂项\imgs\imgs\体系结构考试分布图.png
 杂项\学校政策文件\电信学部关于推荐2024年优秀应届本科毕业生免试攻读研究生工作的实施办法.pdf
 杂项\学校政策文件\西安交通大学基础拔尖班、人工智能试验班学生管理规定-2019年7号.pdf
 杂项\学校政策文件\西安交通大学本科生综合素质测评成绩评定办法.pdf
 杂项\学校政策文件\钱学森书院综合素质测评细则(2022版).pdf
+杂项\学校政策文件\学校政策文件\电信学部关于推荐2024年优秀应届本科毕业生免试攻读研究生工作的实施办法.pdf
+杂项\学校政策文件\学校政策文件\西安交通大学基础拔尖班、人工智能试验班学生管理规定-2019年7号.pdf
+杂项\学校政策文件\学校政策文件\西安交通大学本科生综合素质测评成绩评定办法.pdf
+杂项\学校政策文件\学校政策文件\钱学森书院综合素质测评细则(2022版).pdf
 杂项\组织架构文件\“思博”计试伴学小组章程.pdf
+杂项\组织架构文件\组织架构文件\“思博”计试伴学小组章程.pdf
 杂项\课程编号合集\大三课程编号.xls
 杂项\课程编号合集\大二课程编号.xls
+杂项\课程编号合集\课程编号合集\大三课程编号.xls
+杂项\课程编号合集\课程编号合集\大二课程编号.xls
 研讨班\后续内容\lstm transformer.zip
 研讨班\后续内容\RNN, Transformer, GAN.pptx
 研讨班\后续内容\SVD&PCA.zip
@@ -490,3 +503,4 @@ utils\xjtu-cshonor-utils\课内资料\成绩分布\计试大四课程成绩分�
 研讨班\基础概念\图片\perceptron_explain.png
 研讨班\基础概念\图片\supervised_learning.png
 研讨班\深度神经网络\第5讲-深度学习基础.zip
+课内资料\大三\杂项文件\imgs\体系结构考试分布图.png
